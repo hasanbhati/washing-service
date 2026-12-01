@@ -1,11 +1,13 @@
 import "server-only";
 import { asc, eq, and, inArray } from "drizzle-orm";
 import { db, schema } from "@/db";
+import { ensureDbReady } from "@/db/bootstrap";
 import type { Category, Service } from "@/db/schema";
 
 export type CategoryWithServices = Category & { services: Service[] };
 
 export async function getCatalog({ includeHidden = false } = {}): Promise<CategoryWithServices[]> {
+  await ensureDbReady();
   const [cats, svcs] = await Promise.all([
     db.select().from(schema.categories).orderBy(asc(schema.categories.sortOrder)),
     db
@@ -18,6 +20,7 @@ export async function getCatalog({ includeHidden = false } = {}): Promise<Catego
 }
 
 export async function getService(slug: string) {
+  await ensureDbReady();
   const [row] = await db
     .select({ service: schema.services, category: schema.categories })
     .from(schema.services)

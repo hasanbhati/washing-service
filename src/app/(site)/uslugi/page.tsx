@@ -4,6 +4,8 @@ import { ServicePoster } from "@/components/catalog/ServicePoster";
 import { CATEGORY_INK } from "@/components/catalog/CategoryArt";
 import css from "./uslugi.module.css";
 
+export const dynamic = "force-dynamic";
+
 export const metadata: Metadata = {
   title: "Usługi i ceny",
   description: "Mycie ciśnieniowe, malowanie, ogród, wykończenia i wynajem sprzętu w Jeleniej Górze. Ceny wynajmu online, wycena pozostałych usług na zapytanie.",

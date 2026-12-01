@@ -1,11 +1,14 @@
 import { getCatalog } from "@/lib/catalog";
 import { business } from "@/lib/business";
+import { getSiteUrl } from "@/lib/site-url";
 import { Hero } from "@/components/home/Hero";
 import { HouseMap } from "@/components/home/HouseMap";
 import { CategoryStrip } from "@/components/home/CategoryStrip";
 import { Realizations } from "@/components/home/Realizations";
 import { Rentals } from "@/components/home/Rentals";
 import { Contact, Review } from "@/components/home/Closing";
+
+export const dynamic = "force-dynamic";
 
 export default async function HomePage() {
   const catalog = await getCatalog();
@@ -20,7 +23,7 @@ export default async function HomePage() {
     address: { "@type": "PostalAddress", addressLocality: business.city, postalCode: business.postalCode, addressCountry: "PL" },
     areaServed: business.city,
     sameAs: [business.facebook],
-    url: process.env.SITE_URL ?? undefined,
+    url: getSiteUrl(),
   };
 
   return (

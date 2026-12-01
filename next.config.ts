@@ -1,7 +1,8 @@
 import type { NextConfig } from "next";
 
 const isDev = process.env.NODE_ENV !== "production";
-const isHttps = (process.env.SITE_URL ?? "").startsWith("https://");
+const siteUrl = process.env.SITE_URL ?? (process.env.RAILWAY_PUBLIC_DOMAIN ? `https://${process.env.RAILWAY_PUBLIC_DOMAIN}` : "");
+const isHttps = siteUrl.startsWith("https://");
 
 // shortcut: script-src allows 'unsafe-inline' because Next's static pages ship inline bootstrap scripts;
 // switch to per-request nonces (docs: guides/content-security-policy) if the site ever renders user HTML.

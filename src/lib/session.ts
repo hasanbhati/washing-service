@@ -3,6 +3,7 @@ import { cache } from "react";
 import { cookies } from "next/headers";
 import { redirect } from "next/navigation";
 import { SignJWT, jwtVerify } from "jose";
+import { getSiteUrl } from "./site-url";
 
 const COOKIE = "ws_admin";
 const MAX_AGE_S = 60 * 60 * 8; // one working day
@@ -24,7 +25,7 @@ export async function createSession(s: AdminSession) {
   (await cookies()).set(COOKIE, token, {
     httpOnly: true,
     // Secure whenever the site is served over HTTPS (always in production); plain-http local runs still work
-    secure: (process.env.SITE_URL ?? "").startsWith("https://"),
+    secure: getSiteUrl().startsWith("https://"),
     sameSite: "lax",
     path: "/",
     maxAge: MAX_AGE_S,
