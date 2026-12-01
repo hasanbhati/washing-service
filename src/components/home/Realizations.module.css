@@ -1,0 +1,137 @@
+.section {
+  --wipe: var(--vermilion);
+  background: var(--ink);
+  color: var(--paper);
+  padding-block: var(--s-9);
+}
+
+.head {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+  gap: var(--s-6);
+  align-items: end;
+  margin-bottom: var(--s-7);
+}
+.intro {
+  font-size: var(--step-1);
+  color: #d6d4cc;
+  max-width: 32rem;
+}
+.intro a {
+  color: var(--mustard);
+}
+
+.wall {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--s-5);
+}
+.item {
+  transform: rotate(var(--r, 0deg));
+  transition: transform var(--dur-hover) var(--ease-out);
+}
+.item[data-span="big"] {
+  grid-column: span 2;
+  grid-row: span 2;
+}
+@media (hover: hover) and (pointer: fine) {
+  .item:hover {
+    transform: rotate(0deg) translateY(-6px);
+  }
+}
+
+.photoFrame {
+  margin: 0;
+  padding: var(--s-2) var(--s-2) var(--s-3);
+  background: var(--paper);
+  box-shadow: 0 22px 40px -20px rgb(0 0 0 / 0.75);
+}
+.photo {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+.caption {
+  margin-top: var(--s-2);
+  color: var(--ink);
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
+.reelsTitle {
+  margin-top: var(--s-8);
+  margin-bottom: var(--s-5);
+  font-size: var(--step-2);
+}
+.reels {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--s-5);
+}
+.reel {
+  position: relative;
+  margin: 0;
+  aspect-ratio: 9 / 16;
+  background: #000;
+  overflow: hidden;
+  border: 2px solid var(--paper);
+}
+.reelVideo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.play {
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  width: 4rem;
+  height: 4rem;
+  display: grid;
+  place-items: center;
+  border: 0;
+  border-radius: 50%;
+  background: var(--vermilion);
+  color: var(--ink);
+  cursor: pointer;
+  box-shadow: var(--paper-shadow);
+  transition: transform var(--dur-press) var(--ease-out);
+}
+.play:active {
+  transform: scale(0.94);
+}
+@media (hover: hover) and (pointer: fine) {
+  .play:hover {
+    transform: scale(1.06);
+  }
+}
+.reelCaption {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: var(--s-6) var(--s-3) var(--s-3);
+  background: linear-gradient(transparent, rgb(0 0 0 / 0.75));
+  font-family: var(--font-display);
+  font-weight: 700;
+  pointer-events: none;
+}
+
+@media (max-width: 60rem) {
+  .head {
+    grid-template-columns: 1fr;
+    gap: var(--s-4);
+  }
+  .wall {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .reels {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

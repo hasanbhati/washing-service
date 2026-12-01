@@ -1,0 +1,183 @@
+.page {
+  padding-block: var(--s-8);
+  min-height: 60vh;
+}
+.title {
+  font-size: var(--step-4);
+  margin-bottom: var(--s-6);
+}
+.lead {
+  max-width: 38rem;
+  font-size: var(--step-1);
+  margin-bottom: var(--s-6);
+}
+.h2 {
+  font-size: var(--step-2);
+  margin-bottom: var(--s-5);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+  gap: var(--s-8);
+  align-items: start;
+}
+
+.items {
+  list-style: none;
+  padding: 0;
+  border-top: 2px solid var(--ink);
+}
+.item {
+  display: grid;
+  grid-template-columns: 1fr auto auto;
+  grid-template-areas:
+    "name qty total"
+    "name qty remove";
+  gap: var(--s-2) var(--s-5);
+  align-items: center;
+  padding-block: var(--s-5);
+  border-bottom: 1px solid var(--rule);
+}
+.item > div:first-child {
+  grid-area: name;
+}
+.itemName {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: var(--step-1);
+  text-decoration: none;
+}
+.itemMeta {
+  color: var(--ink-soft);
+  font-size: 0.95rem;
+}
+
+.qty {
+  grid-area: qty;
+  display: flex;
+  align-items: center;
+  gap: var(--s-1);
+}
+.qty button {
+  width: 2.75rem;
+  height: 2.75rem;
+  border: 2px solid var(--ink);
+  background: var(--paper);
+  font-size: 1.3rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform var(--dur-press) var(--ease-out), background-color var(--dur-hover) ease;
+}
+.qty button:active {
+  transform: scale(0.94);
+}
+.qty button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+@media (hover: hover) and (pointer: fine) {
+  .qty button:not(:disabled):hover {
+    background: var(--mustard);
+  }
+}
+.qty input {
+  width: 3.5rem;
+  height: 2.75rem;
+  border: 2px solid var(--ink);
+  text-align: center;
+  font-size: 1rem;
+  font-weight: 700;
+  appearance: textfield;
+}
+.qty input::-webkit-inner-spin-button {
+  appearance: none;
+}
+.unit {
+  margin-left: var(--s-1);
+  min-width: 2.5rem;
+  color: var(--ink-soft);
+  font-size: 0.9rem;
+}
+
+.lineTotal {
+  grid-area: total;
+  justify-self: end;
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: var(--step-1);
+}
+.remove {
+  grid-area: remove;
+  justify-self: end;
+  min-height: 2.75rem;
+  border: 0;
+  background: none;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+  cursor: pointer;
+  color: var(--ink-soft);
+}
+
+.totals {
+  margin-top: var(--s-5);
+  display: grid;
+  gap: var(--s-2);
+}
+.totals > div {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--s-4);
+  align-items: baseline;
+}
+.totals dt {
+  font-weight: 600;
+}
+.totals dd {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: var(--step-2);
+}
+.depositRow dd {
+  font-size: var(--step-1);
+}
+.note {
+  margin-top: var(--s-3);
+  color: var(--ink-soft);
+  font-size: 0.9rem;
+}
+
+.formCard {
+  padding: clamp(1.25rem, 0.8rem + 2vw, 2.5rem);
+  border: 2px solid var(--ink);
+  background: var(--paper);
+  box-shadow: var(--paper-shadow);
+}
+.form {
+  display: grid;
+  gap: var(--s-4);
+}
+.row2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--s-4);
+}
+
+@media (max-width: 60rem) {
+  .grid {
+    grid-template-columns: 1fr;
+    gap: var(--s-7);
+  }
+}
+@media (max-width: 36rem) {
+  .row2 {
+    grid-template-columns: 1fr;
+  }
+  .item {
+    grid-template-columns: 1fr auto;
+    grid-template-areas:
+      "name name"
+      "qty total"
+      "qty remove";
+  }
+}

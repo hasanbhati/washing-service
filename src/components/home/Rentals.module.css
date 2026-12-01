@@ -1,0 +1,99 @@
+.section {
+  --wipe: var(--paper); /* heading pass on a mustard field */
+  background: var(--mustard);
+  color: var(--ink);
+  padding-block: var(--s-9);
+  border-block: 2px solid var(--ink);
+}
+
+.head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  justify-content: space-between;
+  gap: var(--s-4);
+  margin-bottom: var(--s-7);
+}
+.more {
+  font-family: var(--font-display);
+  font-weight: 700;
+}
+
+.list {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--s-5);
+}
+
+.item {
+  display: grid;
+  grid-template-rows: auto 1fr;
+  background: var(--paper);
+  border: 2px solid var(--ink);
+  box-shadow: var(--paper-shadow);
+}
+
+.media {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  border-bottom: 2px solid var(--ink);
+  overflow: hidden;
+}
+.photo {
+  object-fit: cover;
+}
+
+.body {
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  gap: var(--s-3);
+  padding: var(--s-5);
+  justify-items: start;
+}
+.name {
+  font-size: var(--step-2);
+}
+.name a {
+  text-decoration: none;
+}
+.name a:hover {
+  text-decoration: underline;
+}
+.summary {
+  color: var(--ink-soft);
+}
+/* price, deposit and action pinned to the card's foot so all three cards share a baseline */
+.buy {
+  display: grid;
+  gap: var(--s-3);
+  justify-items: start;
+  align-self: end;
+}
+.price {
+  font-family: var(--font-display);
+  font-weight: 800;
+  line-height: 1;
+}
+.amount {
+  font-size: var(--step-4);
+  letter-spacing: -0.04em;
+  /* the price as a stamped figure */
+  display: inline-block;
+  padding: 0.04em 0.12em;
+  background: var(--vermilion);
+  transform: rotate(-2deg);
+}
+.per {
+  font-size: var(--step-1);
+}
+.deposit {
+  font-weight: 600;
+}
+
+@media (max-width: 60rem) {
+  .list {
+    grid-template-columns: 1fr;
+  }
+}

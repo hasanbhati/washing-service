@@ -1,0 +1,42 @@
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  color: var(--ink);
+}
+.logo__mark {
+  width: 2.35rem;
+  height: auto;
+  flex: none;
+}
+.logo__text {
+  display: grid;
+  line-height: 1;
+}
+.logo__name {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 1.3rem;
+  letter-spacing: -0.03em;
+}
+.logo__place {
+  margin-top: 0.2rem;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 0.66rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+}
+@media (max-width: 30rem) {
+  .logo__name {
+    font-size: 1.1rem;
+  }
+  .logo__place {
+    display: none;
+  }
+}
+@media (max-width: 20rem) {
+  .logo__text {
+    display: none;
+  }
+}

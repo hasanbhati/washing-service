@@ -1,0 +1,51 @@
+.page {
+  padding-block: var(--s-8);
+  display: grid;
+  gap: var(--s-6);
+  justify-items: start;
+}
+.title {
+  font-size: var(--step-4);
+  max-width: 16ch;
+}
+.lead {
+  font-size: var(--step-1);
+  max-width: 40rem;
+}
+.card {
+  width: min(100%, 40rem);
+  padding: var(--s-6);
+  border: 2px solid var(--ink);
+  background: var(--paper);
+  box-shadow: var(--paper-shadow);
+  display: grid;
+  gap: var(--s-3);
+}
+.h2 {
+  font-size: var(--step-2);
+}
+.ref {
+  color: var(--ink-soft);
+}
+.items {
+  list-style: none;
+  padding: 0;
+  border-top: 2px solid var(--ink);
+}
+.items li {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--s-4);
+  padding-block: var(--s-3);
+  border-bottom: 1px solid var(--rule);
+}
+.total {
+  display: flex;
+  justify-content: space-between;
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: var(--step-2);
+}
+.deposit {
+  font-weight: 600;
+}

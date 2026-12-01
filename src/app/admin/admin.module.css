@@ -1,0 +1,320 @@
+/* Operate surface: same inks, quieter. Brand lives in the details (ink rules, mustard focus marks, display type for headings). */
+.shell {
+  display: grid;
+  grid-template-columns: 15rem 1fr;
+  min-height: 100svh;
+  background: #f1f0eb;
+}
+.side {
+  position: sticky;
+  top: 0;
+  height: 100svh;
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-5);
+  padding: var(--s-5) var(--s-4);
+  background: var(--ink);
+  color: var(--paper);
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: var(--s-2);
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 1.1rem;
+  text-decoration: none;
+}
+.brand svg {
+  width: 1.8rem;
+  color: var(--vermilion);
+}
+.nav {
+  display: grid;
+  gap: 2px;
+  list-style: none;
+  padding: 0;
+}
+.navLink {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 2.75rem;
+  padding: 0 var(--s-3);
+  border-radius: 2px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: background-color var(--dur-hover) ease;
+}
+.navLink:hover {
+  background: rgb(250 250 247 / 0.08);
+}
+.navLink[aria-current="page"] {
+  background: var(--paper);
+  color: var(--ink);
+}
+.count {
+  min-width: 1.5rem;
+  padding: 0 0.4rem;
+  border-radius: 999px;
+  background: var(--vermilion);
+  color: var(--ink);
+  font-size: 0.8rem;
+  font-weight: 800;
+  text-align: center;
+}
+.sideFoot {
+  margin-top: auto;
+  display: grid;
+  gap: var(--s-2);
+  font-size: 0.9rem;
+  color: #c9c7c0;
+}
+.sideFoot a,
+.sideFoot button {
+  color: var(--paper);
+}
+.linkBtn {
+  justify-self: start;
+  padding: 0;
+  border: 0;
+  background: none;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+  cursor: pointer;
+  font-size: 0.95rem;
+}
+
+.main {
+  padding: var(--s-6) clamp(1rem, 3vw, 3rem) var(--s-8);
+  min-width: 0;
+}
+.pageHead {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--s-4);
+  margin-bottom: var(--s-6);
+}
+.h1 {
+  font-size: var(--step-3);
+}
+.h2 {
+  font-size: var(--step-1);
+  margin-bottom: var(--s-3);
+}
+
+.panel {
+  background: var(--paper);
+  border: 2px solid var(--ink);
+  padding: var(--s-5);
+}
+.panel + .panel {
+  margin-top: var(--s-5);
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr));
+  gap: var(--s-4);
+  margin-bottom: var(--s-6);
+}
+.stat {
+  display: grid;
+  gap: var(--s-1);
+  padding: var(--s-4) var(--s-5);
+  background: var(--paper);
+  border: 2px solid var(--ink);
+  text-decoration: none;
+}
+.stat strong {
+  font-family: var(--font-display);
+  font-size: var(--step-3);
+  line-height: 1;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+.table th {
+  text-align: left;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 0.8rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: var(--s-2) var(--s-3);
+  border-bottom: 2px solid var(--ink);
+  white-space: nowrap;
+}
+.table td {
+  padding: var(--s-3);
+  border-bottom: 1px solid var(--rule);
+  vertical-align: middle;
+}
+.table tr:hover td {
+  background: #fbf6e6;
+}
+.num {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.muted {
+  color: var(--ink-soft);
+  font-size: 0.875rem;
+}
+.code {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 0.8rem;
+  letter-spacing: 0.06em;
+}
+
+.badge {
+  display: inline-block;
+  padding: 0.15rem 0.5rem;
+  border: 1.5px solid var(--ink);
+  border-radius: 2px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+.badge[data-tone="on"] {
+  background: var(--mustard);
+}
+.badge[data-tone="off"] {
+  background: transparent;
+  color: var(--ink-soft);
+  border-style: dashed;
+}
+.badge[data-tone="alert"] {
+  background: var(--vermilion);
+}
+.badge[data-tone="good"] {
+  background: #cfe8cf;
+}
+
+.rowActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-1);
+  justify-content: flex-end;
+}
+.iconBtn {
+  display: inline-grid;
+  place-items: center;
+  min-width: 2.5rem;
+  height: 2.5rem;
+  padding: 0 var(--s-2);
+  border: 1.5px solid var(--ink);
+  border-radius: 2px;
+  background: var(--paper);
+  font-size: 0.875rem;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color var(--dur-hover) ease, transform var(--dur-press) var(--ease-out);
+}
+.iconBtn:hover {
+  background: var(--mustard);
+}
+.iconBtn:active {
+  transform: scale(0.95);
+}
+.iconBtn:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+.danger:hover {
+  background: var(--vermilion);
+}
+
+.catTitle {
+  display: flex;
+  align-items: center;
+  gap: var(--s-2);
+  font-size: var(--step-1);
+  margin: var(--s-6) 0 var(--s-3);
+}
+
+.notice {
+  margin-bottom: var(--s-5);
+  padding: var(--s-3) var(--s-4);
+  background: var(--mustard);
+  border: 2px solid var(--ink);
+  font-weight: 600;
+}
+
+.formGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--s-4) var(--s-5);
+}
+.full {
+  grid-column: 1 / -1;
+}
+.hint {
+  color: var(--ink-soft);
+  font-size: 0.85rem;
+}
+.formActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-3);
+  margin-top: var(--s-6);
+}
+.preview {
+  width: 12rem;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border: 2px solid var(--ink);
+}
+
+.inlineForm {
+  display: flex;
+  gap: var(--s-2);
+  align-items: center;
+}
+.inlineForm select {
+  min-height: 2.5rem;
+  border: 1.5px solid var(--ink);
+  border-radius: 2px;
+  background: #fff;
+  padding: 0 var(--s-2);
+}
+
+.empty {
+  padding: var(--s-6);
+  text-align: center;
+  color: var(--ink-soft);
+}
+
+@media (max-width: 56rem) {
+  .shell {
+    grid-template-columns: 1fr;
+  }
+  .side {
+    position: static;
+    height: auto;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+  }
+  .nav {
+    grid-auto-flow: column;
+    overflow-x: auto;
+  }
+  .sideFoot {
+    margin: 0;
+  }
+  .formGrid {
+    grid-template-columns: 1fr;
+  }
+  .tableWrap {
+    overflow-x: auto;
+  }
+}

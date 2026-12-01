@@ -1,0 +1,99 @@
+.review {
+  background: var(--paper);
+  padding-block: var(--s-9);
+}
+.reviewInner {
+  display: grid;
+  justify-items: center;
+}
+.quote {
+  margin: 0;
+  max-width: 52rem;
+  text-align: center;
+}
+.quote blockquote p {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: var(--step-3);
+  line-height: 1;
+  letter-spacing: -0.03em;
+}
+.quote figcaption {
+  margin-top: var(--s-5);
+  color: var(--ink-soft);
+}
+
+.contact {
+  background: var(--ultra);
+  color: var(--paper);
+  padding-block: var(--s-9);
+}
+.contactGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+  gap: var(--s-8);
+  align-items: start;
+}
+.contactTitle {
+  font-size: var(--step-3);
+  max-width: 14ch;
+}
+.phones {
+  list-style: none;
+  padding: 0;
+  margin-top: var(--s-6);
+  display: grid;
+  gap: var(--s-1);
+}
+.phone {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: clamp(2.4rem, 1.6rem + 3.4vw, 4.4rem);
+  letter-spacing: -0.03em;
+  line-height: 1;
+  color: var(--mustard);
+  text-decoration: none;
+  background-image: linear-gradient(var(--paper), var(--paper));
+  background-repeat: no-repeat;
+  background-position: 0 100%;
+  background-size: 0% 4px;
+  transition: background-size var(--dur-hover) var(--ease-out);
+}
+@media (hover: hover) and (pointer: fine) {
+  .phone:hover {
+    background-size: 100% 4px;
+  }
+}
+.mail {
+  margin-top: var(--s-4);
+  font-size: var(--step-1);
+}
+.note {
+  margin-top: var(--s-5);
+  color: var(--on-ultra-soft);
+}
+
+.formCard {
+  background: var(--paper);
+  color: var(--ink);
+  padding: clamp(1.25rem, 0.8rem + 2vw, 2.5rem);
+  box-shadow: 0 30px 50px -28px rgb(0 0 0 / 0.6);
+  transform: rotate(0.8deg);
+}
+.formCard :focus-visible {
+  outline-color: var(--ultra);
+}
+.formTitle {
+  font-size: var(--step-2);
+  margin-bottom: var(--s-5);
+}
+
+@media (max-width: 60rem) {
+  .contactGrid {
+    grid-template-columns: 1fr;
+    gap: var(--s-7);
+  }
+  .formCard {
+    transform: none;
+  }
+}

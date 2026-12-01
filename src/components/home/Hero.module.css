@@ -1,0 +1,196 @@
+.hero {
+  position: relative;
+  isolation: isolate;
+  background: var(--vermilion);
+  color: var(--ink);
+  overflow: clip;
+  border-bottom: 2px solid var(--ink);
+}
+
+.grid {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: center;
+  min-height: min(calc(100svh - var(--header-h)), 54rem);
+  padding-block: var(--s-7);
+}
+
+.copy {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  gap: var(--s-5);
+  max-width: 44rem;
+}
+
+.title {
+  font-size: clamp(3.4rem, 1.5rem + 7.4vw, 6rem);
+  line-height: 0.88;
+  letter-spacing: -0.04em;
+  font-variation-settings: "wdth" 88, "opsz" 96;
+}
+.line {
+  display: block;
+}
+.lineTwo {
+  /* hand-cut: the second line sits off-axis like pasted paper */
+  display: inline-block;
+  margin-top: 0.16em;
+  padding: 0.02em 0.14em 0.08em;
+  background: var(--paper);
+  transform: rotate(-2deg);
+  transform-origin: left center;
+  box-shadow: var(--paper-shadow);
+}
+
+.lead {
+  max-width: 25rem;
+  font-size: var(--step-1);
+  line-height: 1.45;
+  color: var(--on-vermilion-soft);
+}
+
+.tabs {
+  margin-top: var(--s-2);
+}
+.tabsLabel {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.05rem;
+  margin-bottom: var(--s-2);
+}
+.tabs ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-2);
+  list-style: none;
+  padding: 0;
+}
+.tab {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  padding: 0.35rem 0.9rem;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-display);
+  font-weight: 700;
+  text-decoration: none;
+  border: 2px solid var(--ink); /* holds the tab's edge where it lands on the white band */
+  border-radius: 2px;
+  box-shadow: var(--paper-shadow);
+  transform: rotate(calc((var(--i, 0) - 2) * 0.6deg));
+  transition:
+    transform var(--dur-hover) var(--ease-out),
+    background-color var(--dur-hover) ease,
+    box-shadow var(--dur-hover) var(--ease-out);
+}
+@media (hover: hover) and (pointer: fine) {
+  .tab:hover {
+    background: var(--mustard);
+    transform: translateY(-3px) rotate(0deg);
+    box-shadow: var(--paper-shadow-lift);
+  }
+}
+.tab:active {
+  transform: scale(0.97);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-3);
+}
+
+/* Stage: one poster — the scene sits behind the type (z below .copy), the headline runs onto it */
+.stage {
+  position: absolute;
+  z-index: 0;
+  left: 26%;
+  top: 50%;
+  transform: translateY(-50%);
+  aspect-ratio: 600 / 640;
+  width: min(70%, 58rem);
+  pointer-events: none;
+}
+.art,
+.canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.canvas {
+  inset: -12% -18% -8% -18%;
+  width: auto;
+  height: auto;
+  opacity: 0;
+  transition: opacity 600ms var(--ease-out);
+}
+.art {
+  transition: opacity 600ms var(--ease-out);
+}
+.stage[data-ready="true"] .canvas {
+  opacity: 1;
+}
+.stage[data-ready="true"] .art {
+  opacity: 0;
+}
+
+/* Entrance: paper slid onto the board, once */
+@media (prefers-reduced-motion: no-preference) {
+  .line {
+    animation: slide-in 700ms var(--ease-out) both;
+  }
+  .lineTwo {
+    animation: slide-in-tilt 760ms 90ms var(--ease-out) both;
+  }
+  .lead {
+    animation: fade-up 600ms 200ms var(--ease-out) both;
+  }
+  .tabs li {
+    animation: fade-up 500ms calc(280ms + var(--i) * 45ms) var(--ease-out) both;
+  }
+  .actions {
+    animation: fade-up 500ms 520ms var(--ease-out) both;
+  }
+}
+/* Content is visible from the first frame; only position settles, so a stalled animation never hides text. */
+@keyframes slide-in {
+  from {
+    transform: translateX(-0.35em) rotate(-1deg);
+  }
+}
+@keyframes slide-in-tilt {
+  from {
+    transform: translateX(-0.25em) rotate(-7deg) scale(0.96);
+  }
+}
+@keyframes fade-up {
+  from {
+    transform: translateY(12px);
+  }
+}
+
+@media (max-width: 60rem) {
+  .grid {
+    grid-template-columns: 1fr;
+    min-height: 0;
+    padding-block: var(--s-6) 0;
+    gap: var(--s-4);
+  }
+  .stage {
+    position: relative;
+    top: auto;
+    right: auto;
+    transform: none;
+    justify-self: center;
+    width: 100%;
+    max-width: 26rem;
+    left: auto;
+    width: 100%;
+    margin-top: var(--s-2); /* below the actions: the call button is never covered */
+    margin-bottom: calc(var(--s-6) * -1);
+  }
+}

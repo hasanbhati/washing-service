@@ -1,0 +1,31 @@
+.page {
+  padding-block: var(--s-8);
+}
+.page h1 {
+  font-size: var(--step-4);
+  margin-bottom: var(--s-5);
+}
+.page h2 {
+  font-size: var(--step-2);
+  margin-top: var(--s-7);
+  margin-bottom: var(--s-3);
+}
+.page p,
+.page li {
+  max-width: 68ch;
+}
+.page p + p {
+  margin-top: var(--s-3);
+}
+.page ul {
+  padding-left: 1.2rem;
+  display: grid;
+  gap: var(--s-2);
+}
+.draft {
+  margin-bottom: var(--s-6);
+  padding: var(--s-4);
+  background: var(--mustard);
+  border: 2px solid var(--ink);
+  font-weight: 600;
+}

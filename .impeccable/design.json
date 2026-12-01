@@ -1,0 +1,476 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-01T16:50:21.660Z",
+  "title": "Design System: Washing service",
+  "extensions": {
+    "colorMeta": {
+      "vermilion": {
+        "role": "primary",
+        "displayName": "Poster Vermilion",
+        "canonical": "#ee4123",
+        "tonalRamp": [
+          "#3d0f07",
+          "#6b1a0c",
+          "#9c2814",
+          "#c8331b",
+          "#ee4123",
+          "#f47a63",
+          "#f9b3a5",
+          "#fde6e1"
+        ]
+      },
+      "ultramarine": {
+        "role": "secondary",
+        "displayName": "Clean Ultramarine",
+        "canonical": "#1f3bd1",
+        "tonalRamp": [
+          "#090f3a",
+          "#101d6b",
+          "#172c9f",
+          "#1f3bd1",
+          "#4d63e0",
+          "#8595ea",
+          "#bcc6f4",
+          "#e8ecfc"
+        ]
+      },
+      "mustard": {
+        "role": "tertiary",
+        "displayName": "Press Mustard",
+        "canonical": "#f2b30a",
+        "tonalRamp": [
+          "#3b2b02",
+          "#6a4f04",
+          "#9a7306",
+          "#c99608",
+          "#f2b30a",
+          "#f6c94f",
+          "#fadf95",
+          "#fdf3d6"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Press Ink",
+        "canonical": "#121212",
+        "tonalRamp": [
+          "#121212",
+          "#2a2927",
+          "#45433d",
+          "#6b6860",
+          "#94918a",
+          "#bdbab3",
+          "#e2e0da",
+          "#fafaf7"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Paper White",
+        "canonical": "#fafaf7",
+        "tonalRamp": [
+          "#45433d",
+          "#6b6860",
+          "#94918a",
+          "#c9c7c0",
+          "#e2e0da",
+          "#f1f0eb",
+          "#fafaf7",
+          "#ffffff"
+        ]
+      },
+      "grime": {
+        "role": "neutral",
+        "displayName": "Grime Olive",
+        "canonical": "#6e6a4e",
+        "tonalRamp": [
+          "#1e1d15",
+          "#36342a",
+          "#4f4c39",
+          "#6e6a4e",
+          "#8d8970",
+          "#ada996",
+          "#cecbbd",
+          "#eeede6"
+        ]
+      },
+      "ink-soft": {
+        "role": "neutral",
+        "displayName": "Soft Ink",
+        "canonical": "#45433d"
+      },
+      "on-vermilion-soft": {
+        "role": "neutral",
+        "displayName": "Burnt Ink",
+        "canonical": "#2a0d06"
+      },
+      "on-ultra-soft": {
+        "role": "neutral",
+        "displayName": "Pale Ultramarine",
+        "canonical": "#d9defa"
+      },
+      "rule": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "canonical": "rgb(18 18 18 / 0.14)"
+      },
+      "field-white": {
+        "role": "neutral",
+        "displayName": "Field White",
+        "canonical": "#ffffff"
+      },
+      "error": {
+        "role": "neutral",
+        "displayName": "Error Red",
+        "canonical": "#b3261e"
+      },
+      "operate-ground": {
+        "role": "neutral",
+        "displayName": "Operate Ground",
+        "canonical": "#f1f0eb"
+      }
+    },
+    "contrastPairs": [
+      {
+        "fg": "ink",
+        "bg": "vermilion",
+        "ratio": 4.8
+      },
+      {
+        "fg": "paper",
+        "bg": "ultramarine",
+        "ratio": 7.7
+      },
+      {
+        "fg": "ink",
+        "bg": "mustard",
+        "ratio": 10
+      },
+      {
+        "fg": "ink",
+        "bg": "paper",
+        "ratio": 17.9
+      },
+      {
+        "fg": "ink-soft",
+        "bg": "paper",
+        "ratio": 9.6
+      },
+      {
+        "fg": "on-ultra-soft",
+        "bg": "ultramarine",
+        "ratio": 6.1
+      },
+      {
+        "fg": "paper",
+        "bg": "vermilion",
+        "ratio": 3.7,
+        "note": "large text only (24px+, or bold 19px+)"
+      }
+    ],
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Hero headline and catalogue page heads; hand-cut poster lettering, one line may ride a -2deg paper slab."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section titles (max 18ch), review quote, footer claim, admin page titles."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Poster and rental titles, form card titles."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "All running copy in Onest at 17px; leads use step 1."
+      },
+      "label": {
+        "displayName": "Poster Credit",
+        "purpose": "Catalogue codes, counts, order numbers and table heads only; never a decorative eyebrow."
+      }
+    },
+    "typeScale": [
+      {
+        "name": "step--1",
+        "value": "0.875rem"
+      },
+      {
+        "name": "step-0",
+        "value": "1.0625rem"
+      },
+      {
+        "name": "step-1",
+        "value": "clamp(1.2rem, 1.1rem + 0.5vw, 1.45rem)"
+      },
+      {
+        "name": "step-2",
+        "value": "clamp(1.5rem, 1.25rem + 1.1vw, 2.1rem)"
+      },
+      {
+        "name": "step-3",
+        "value": "clamp(2rem, 1.5rem + 2.4vw, 3.4rem)"
+      },
+      {
+        "name": "step-4",
+        "value": "clamp(2.8rem, 1.6rem + 5.6vw, 6rem)"
+      }
+    ],
+    "shadows": [
+      {
+        "name": "paper-rest",
+        "value": "0 1px 1px rgb(18 18 18 / 0.08), 0 14px 28px -16px rgb(18 18 18 / 0.45)",
+        "purpose": "Buttons, posters, tabs, headline slab, rental cards at rest."
+      },
+      {
+        "name": "paper-lift",
+        "value": "0 2px 2px rgb(18 18 18 / 0.08), 0 26px 40px -18px rgb(18 18 18 / 0.5)",
+        "purpose": "Hover state of anything at rest."
+      },
+      {
+        "name": "pinned-print",
+        "value": "0 22px 40px -20px rgb(0 0 0 / 0.75)",
+        "purpose": "Photo mounts on the ink section."
+      },
+      {
+        "name": "form-sheet",
+        "value": "0 30px 50px -28px rgb(0 0 0 / 0.6)",
+        "purpose": "Quote form laid on ultramarine."
+      },
+      {
+        "name": "zone-lift",
+        "value": "drop-shadow(0 14px 12px rgb(18 18 18 / 0.35))",
+        "purpose": "House-map zone hover (SVG filter)."
+      }
+    ],
+    "materials": [
+      {
+        "name": "cut-paper-filter",
+        "value": "<filter id=\"cut-paper\"><feTurbulence type=\"fractalNoise\" baseFrequency=\"0.04\" numOctaves=\"2\" seed=\"11\"/><feDisplacementMap in=\"SourceGraphic\" scale=\"4\"/></filter>",
+        "purpose": "Shared roughened cut edge for category art and house-map zones, declared once in src/app/(site)/layout.tsx. Hero art keeps its own #hero-cut-paper at 0.035 / scale 5."
+      },
+      {
+        "name": "multiply-overprint",
+        "value": "mix-blend-mode: multiply",
+        "purpose": "Overlapping cut-paper shapes darken like a second ink pass. WebGL hero uses a translucent material (opacity 0.82) instead."
+      },
+      {
+        "name": "grain",
+        "value": "--grain: 220px tiled SVG feTurbulence fractalNoise (baseFrequency 0.85, 3 octaves, stitched); .grain::after { background-image: var(--grain); opacity: 0.22; mix-blend-mode: multiply; z-index: 1 } children z-index 2",
+        "purpose": "Screen-print grain over colour fields: hero, rentals, contact, category posters, catalogue head, service detail head."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(0.23, 1, 0.32, 1)",
+        "purpose": "Default for all transforms, reveals and lifts."
+      },
+      {
+        "name": "ease-in-out",
+        "value": "cubic-bezier(0.77, 0, 0.175, 1)",
+        "purpose": "Reserved for on-screen moves between two states."
+      },
+      {
+        "name": "dur-press",
+        "value": "140ms",
+        "purpose": "Press scale (0.94 to 0.98)."
+      },
+      {
+        "name": "dur-hover",
+        "value": "220ms",
+        "purpose": "Hover lifts, tilts, colour fills, highlighter sweeps."
+      },
+      {
+        "name": "dur-reveal",
+        "value": "700ms",
+        "purpose": "Hero entrance: translate + rotate settle, staggered 45ms per tab; position only, never opacity."
+      },
+      {
+        "name": "pass-wipe",
+        "value": "::before band 0.38em, scaleX(0 to 1) rotate(-1deg), animation-timeline: view(), range entry 20% to cover 40%; @supports + prefers-reduced-motion: no-preference",
+        "purpose": "Wash pass behind each section title; --wipe colour: mustard default, paper on mustard field, vermilion on ink field."
+      },
+      {
+        "name": "media-zoom",
+        "value": "600ms",
+        "purpose": "Poster media scale to 1.04 on hover; hero canvas/SVG crossfade."
+      },
+      {
+        "name": "menu-reveal",
+        "value": "clip-path 300ms in / 260ms out",
+        "purpose": "Mobile nav sheet."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "animation/transition 0.01ms; no smooth scroll; SVG poster replaces the 3D scene",
+        "purpose": "Reduced motion is static."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "compact",
+        "value": "30rem"
+      },
+      {
+        "name": "sm",
+        "value": "40rem"
+      },
+      {
+        "name": "admin",
+        "value": "56rem"
+      },
+      {
+        "name": "md",
+        "value": "60rem"
+      },
+      {
+        "name": "lg",
+        "value": "70rem"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Ink Button",
+      "kind": "button",
+      "refersTo": "button-ink",
+      "description": "Default cut-paper slab action.",
+      "html": "<button class=\"ds-btn\">Zadzwoń 603 545 855</button>",
+      "css": ".ds-btn { display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem; min-height: 3rem; padding: 0.7rem 1.35rem; border: 0; border-radius: 2px; background: var(--ink, #121212); color: var(--paper, #fafaf7); font-family: var(--font-display, 'Bricolage Grotesque', 'Arial Narrow', sans-serif); font-weight: 700; font-size: 1.05rem; letter-spacing: -0.01em; cursor: pointer; box-shadow: 0 1px 1px rgb(18 18 18 / 0.08), 0 14px 28px -16px rgb(18 18 18 / 0.45); transition: transform 140ms cubic-bezier(0.23, 1, 0.32, 1), box-shadow 220ms cubic-bezier(0.23, 1, 0.32, 1); } .ds-btn:hover { transform: translateY(-2px) rotate(-0.6deg); box-shadow: 0 2px 2px rgb(18 18 18 / 0.08), 0 26px 40px -18px rgb(18 18 18 / 0.5); } .ds-btn:active { transform: scale(0.97); } .ds-btn:focus-visible { outline: 3px solid #1f3bd1; outline-offset: 3px; }"
+    },
+    {
+      "name": "Mustard Button",
+      "kind": "button",
+      "refersTo": "button-mustard",
+      "description": "Slab variant for ink and ultramarine fields.",
+      "html": "<button class=\"ds-btn-mustard\">Wyślij zapytanie</button>",
+      "css": ".ds-btn-mustard { display: inline-flex; align-items: center; min-height: 3rem; padding: 0.7rem 1.35rem; border: 0; border-radius: 2px; background: #f2b30a; color: #121212; font-family: var(--font-display, 'Bricolage Grotesque', 'Arial Narrow', sans-serif); font-weight: 700; font-size: 1.05rem; cursor: pointer; box-shadow: 0 1px 1px rgb(18 18 18 / 0.08), 0 14px 28px -16px rgb(18 18 18 / 0.45); transition: transform 140ms cubic-bezier(0.23, 1, 0.32, 1), box-shadow 220ms cubic-bezier(0.23, 1, 0.32, 1); } .ds-btn-mustard:hover { transform: translateY(-2px) rotate(-0.6deg); box-shadow: 0 2px 2px rgb(18 18 18 / 0.08), 0 26px 40px -18px rgb(18 18 18 / 0.5); } .ds-btn-mustard:active { transform: scale(0.97); } .ds-btn-mustard:focus-visible { outline: 3px solid #1f3bd1; outline-offset: 3px; }"
+    },
+    {
+      "name": "Ghost Button",
+      "kind": "button",
+      "refersTo": "button-ghost",
+      "description": "Transparent slab with a 2px inset currentColor ring; no shadow.",
+      "html": "<button class=\"ds-btn-ghost\">Cały katalog</button>",
+      "css": ".ds-btn-ghost { display: inline-flex; align-items: center; min-height: 3rem; padding: 0.7rem 1.35rem; border: 0; border-radius: 2px; background: transparent; color: #121212; box-shadow: inset 0 0 0 2px currentColor; font-family: var(--font-display, 'Bricolage Grotesque', 'Arial Narrow', sans-serif); font-weight: 700; font-size: 1.05rem; cursor: pointer; transition: transform 140ms cubic-bezier(0.23, 1, 0.32, 1); } .ds-btn-ghost:hover { transform: translateY(-2px) rotate(-0.6deg); } .ds-btn-ghost:active { transform: scale(0.97); } .ds-btn-ghost:focus-visible { outline: 3px solid #1f3bd1; outline-offset: 3px; }"
+    },
+    {
+      "name": "Text Field",
+      "kind": "input",
+      "refersTo": "input-field",
+      "description": "Blank white slip with a 2px ink edge.",
+      "html": "<label class=\"ds-field\"><span>Telefon</span><input type=\"tel\" placeholder=\"603 545 855\"></label>",
+      "css": ".ds-field { display: grid; gap: 0.25rem; font-family: var(--font-text, Onest, system-ui, sans-serif); } .ds-field span { font-weight: 600; font-size: 0.95rem; color: #121212; } .ds-field input { min-height: 3rem; padding: 0.65rem 0.8rem; border: 2px solid #121212; border-radius: 2px; background: #fff; font-size: 1rem; caret-color: #1f3bd1; } .ds-field input::placeholder { color: #6b6860; } .ds-field input:focus-visible { outline: 3px solid #1f3bd1; outline-offset: 1px; } .ds-field input[aria-invalid=\"true\"] { border-color: #b3261e; }"
+    },
+    {
+      "name": "Header Nav",
+      "kind": "nav",
+      "refersTo": "header-nav",
+      "description": "Paper bar with mustard highlighter-bar links.",
+      "html": "<nav class=\"ds-nav\"><a href=\"#\" aria-current=\"page\">Usługi</a><a href=\"#\">Realizacje</a><a href=\"#\">Wynajem</a><a href=\"#\">Kontakt</a></nav>",
+      "css": ".ds-nav { display: flex; gap: 0.25rem; padding: 0.5rem 1rem; background: #fafaf7; border-bottom: 2px solid #121212; } .ds-nav a { display: inline-flex; align-items: center; min-height: 2.75rem; padding: 0 0.75rem; color: #121212; text-decoration: none; font-family: var(--font-display, 'Bricolage Grotesque', 'Arial Narrow', sans-serif); font-weight: 700; font-size: 1.05rem; background-image: linear-gradient(#f2b30a, #f2b30a); background-repeat: no-repeat; background-position: 0 72%; background-size: 0% 0.45em; transition: background-size 220ms cubic-bezier(0.23, 1, 0.32, 1); } .ds-nav a:hover, .ds-nav a[aria-current=\"page\"] { background-size: 100% 0.45em; } .ds-nav a:focus-visible { outline: 3px solid #1f3bd1; outline-offset: 3px; }"
+    },
+    {
+      "name": "Service Poster",
+      "kind": "card",
+      "refersTo": "service-poster",
+      "description": "The catalogue's strict repeating unit: 4:3 art panel, credit-code chip, ink-ruled body.",
+      "html": "<article class=\"ds-poster\"><div class=\"ds-poster-art\"><span class=\"ds-credit\">MY-01</span></div><div class=\"ds-poster-body\"><h3>Mycie elewacji</h3><p>Ciśnieniowo, z chemią dobraną do tynku.</p><strong>Wycena</strong></div></article>",
+      "css": ".ds-poster { width: 18rem; background: #fafaf7; border: 2px solid #121212; box-shadow: 0 1px 1px rgb(18 18 18 / 0.08), 0 14px 28px -16px rgb(18 18 18 / 0.45); transition: transform 220ms cubic-bezier(0.23, 1, 0.32, 1), box-shadow 220ms cubic-bezier(0.23, 1, 0.32, 1); } .ds-poster:hover { transform: translateY(-5px) rotate(-0.5deg); box-shadow: 0 2px 2px rgb(18 18 18 / 0.08), 0 26px 40px -18px rgb(18 18 18 / 0.5); } .ds-poster-art { position: relative; aspect-ratio: 4 / 3; background: #1f3bd1; border-bottom: 2px solid #121212; } .ds-credit { position: absolute; top: 0.75rem; right: 0.75rem; padding: 0.2rem 0.5rem; background: #fafaf7; color: #121212; font-family: var(--font-display, 'Bricolage Grotesque', 'Arial Narrow', sans-serif); font-weight: 700; font-size: 0.875rem; letter-spacing: 0.08em; text-transform: uppercase; font-variant-numeric: tabular-nums; } .ds-poster-body { display: grid; gap: 0.75rem; padding: 1.5rem; font-family: var(--font-text, Onest, system-ui, sans-serif); } .ds-poster-body h3 { margin: 0; font-family: var(--font-display, 'Bricolage Grotesque', 'Arial Narrow', sans-serif); font-weight: 800; font-size: 1.8rem; line-height: 1; letter-spacing: -0.035em; color: #121212; } .ds-poster-body p { margin: 0; color: #45433d; } .ds-poster-body strong { font-family: var(--font-display, 'Bricolage Grotesque', 'Arial Narrow', sans-serif); font-weight: 700; color: #45433d; }"
+    },
+    {
+      "name": "Hero Tab",
+      "kind": "chip",
+      "refersTo": "hero-tab",
+      "description": "Paper slip with a 2px ink edge on the vermilion field; fans by index, turns mustard and straightens on hover.",
+      "html": "<div class=\"ds-tabs\"><a class=\"ds-tab\" style=\"--i:0\">Mycie</a><a class=\"ds-tab\" style=\"--i:1\">Malowanie</a><a class=\"ds-tab\" style=\"--i:2\">Ogród</a><a class=\"ds-tab\" style=\"--i:3\">Wykończenia</a><a class=\"ds-tab\" style=\"--i:4\">Wynajem</a></div>",
+      "css": ".ds-tabs { display: flex; flex-wrap: wrap; gap: 0.5rem; padding: 1.5rem; background: #ee4123; } .ds-tab { display: inline-flex; align-items: center; min-height: 2.75rem; padding: 0.35rem 0.9rem; background: #fafaf7; color: #121212; font-family: var(--font-display, 'Bricolage Grotesque', 'Arial Narrow', sans-serif); font-weight: 700; text-decoration: none; border: 2px solid #121212; border-radius: 2px; cursor: pointer; box-shadow: 0 1px 1px rgb(18 18 18 / 0.08), 0 14px 28px -16px rgb(18 18 18 / 0.45); transform: rotate(calc((var(--i, 0) - 2) * 0.6deg)); transition: transform 220ms cubic-bezier(0.23, 1, 0.32, 1), background-color 220ms ease; } .ds-tab:hover { background: #f2b30a; transform: translateY(-3px) rotate(0deg); } .ds-tab:active { transform: scale(0.97); } .ds-tab:focus-visible { outline: 3px solid #121212; outline-offset: 3px; }"
+    },
+    {
+      "name": "Operate Status Badge",
+      "kind": "chip",
+      "refersTo": "operate-badge",
+      "description": "Admin status tags: mustard on, dashed off, vermilion alert.",
+      "html": "<span class=\"ds-badge\" data-tone=\"on\">Aktywna</span> <span class=\"ds-badge\" data-tone=\"off\">Ukryta</span> <span class=\"ds-badge\" data-tone=\"alert\">Nowe</span>",
+      "css": ".ds-badge { display: inline-block; padding: 0.15rem 0.5rem; border: 1.5px solid #121212; border-radius: 2px; font-family: var(--font-text, Onest, system-ui, sans-serif); font-size: 0.8rem; font-weight: 700; color: #121212; } .ds-badge[data-tone=\"on\"] { background: #f2b30a; } .ds-badge[data-tone=\"off\"] { color: #45433d; border-style: dashed; } .ds-badge[data-tone=\"alert\"] { background: #ee4123; }"
+    },
+    {
+      "name": "Section Title",
+      "kind": "custom",
+      "refersTo": "section-title",
+      "description": "Headline with the wash-pass band wiping in behind its baseline on scroll.",
+      "html": "<h2 class=\"ds-section-title\">Cały dom, jedna ekipa</h2>",
+      "css": ".ds-section-title { position: relative; isolation: isolate; width: fit-content; max-width: 18ch; margin: 0; font-family: var(--font-display, 'Bricolage Grotesque', 'Arial Narrow', sans-serif); font-weight: 800; font-size: clamp(2rem, 1.5rem + 2.4vw, 3.4rem); line-height: 0.95; letter-spacing: -0.035em; color: #121212; } .ds-section-title::before { content: ''; position: absolute; z-index: -1; left: -0.12em; right: -0.12em; bottom: 0.08em; height: 0.38em; background: var(--wipe, #f2b30a); transform-origin: left center; transform: scaleX(0) rotate(-1deg); transition: transform 700ms cubic-bezier(0.23, 1, 0.32, 1); } .ds-section-title:hover::before { transform: scaleX(1) rotate(-1deg); }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Poster Board",
+    "overview": "Every surface is a poster pinned to a board. Flat screen-print inks own whole regions (a section is vermilion, or ultramarine, or mustard, or ink, never a sprinkle of accent on white), and the things on top of them are pieces of cut paper: posters, tabs, buttons, photo prints and price stamps, each with a thin ink edge or a soft real shadow, some sitting a degree or two off-axis as if pasted by hand. Headlines are hand-cut lettering in Bricolage Grotesque at 800 weight, narrowed and tight; everything readable is Onest at 17px.\n\nIllustration is cut paper, not drawing: circles, triangles, bars and slabs in flat ink, their edges roughened by one shared SVG displacement filter, overlapping with `multiply` so overlaps darken like a second ink pass. Colour fields carry a fine screen-print grain, so the ink reads as printed rather than flat on glass. Depth is stacked paper and soft shadow only. Motion is paper slid onto a board: a short translate with a small rotation that settles, ease-out, and nothing that hides text; each section heading is underscored by a wash pass that wipes in as it scrolls into view.\n\nThe admin is the same press in Operate mode: the inks stay, the tilt and the big type go. Ink sidebar, warm grey ground, paper panels with 2px ink rules, mustard for \"on\", vermilion for \"needs you\".",
+    "keyCharacteristics": [
+      "Five screen-print inks on paper white, each owning whole regions.",
+      "Cut-paper illustration with one roughened-edge filter and multiply overprint; paper grain multiplied over colour fields.",
+      "A wash-pass band wipes in behind every section heading on scroll.",
+      "2px ink rules and 2px corners; soft, long, low-opacity shadows; no hard offsets.",
+      "Display set huge, tight and off-axis; one headline line may ride a tilted paper slab.",
+      "Catalogue codes (MY-01) printed as poster credits: tracked uppercase, tabular.",
+      "Motion: translate + 0.5 to 2 degree rotation, `cubic-bezier(0.23, 1, 0.32, 1)`, static under reduced motion."
+    ],
+    "rules": [
+      {
+        "name": "The Fields Not Sprinkles Rule",
+        "body": "A colour enters by owning a region: a section, a poster's art panel, a slab, a stamp. It never arrives as a thin accent line or tinted text on paper.",
+        "section": "colors"
+      },
+      {
+        "name": "The Fixed Pairs Rule",
+        "body": "Only these text pairs exist: ink on vermilion, paper on ultramarine, ink on mustard, ink on paper, paper on ink. Paper on vermilion only at 24px+ or bold 19px+. Never mustard text on paper.",
+        "section": "colors"
+      },
+      {
+        "name": "The Focus Follows the Ground Rule",
+        "body": "Focus is a 3px ultramarine outline at 3px offset; on ultramarine and ink grounds it turns mustard, on vermilion it turns ink.",
+        "section": "colors"
+      },
+      {
+        "name": "The Hand-Cut Line Rule",
+        "body": "A display headline may set one line on a paper slab rotated -2deg with a soft paper shadow, like a pasted strip. One per headline, never more.",
+        "section": "typography"
+      },
+      {
+        "name": "The Wash Pass Rule",
+        "body": "Every section title carries one wash-pass band behind its baseline (0.38em tall, rotated -1deg, scaling in from the left as the heading enters view). The band is mustard by default and takes the field's own contrast ink where mustard would vanish: paper on the mustard rentals field, vermilion on the ink work field. Heading text is never hidden by it.",
+        "section": "typography"
+      },
+      {
+        "name": "The Credit Line Rule",
+        "body": "Small uppercase tracked type is reserved for real index data (codes, counts, order numbers, table heads, footer column heads). It is never a decorative label above a headline.",
+        "section": "typography"
+      },
+      {
+        "name": "The Soft Paper Rule",
+        "body": "Shadows are long, soft and negative-spread. Never a hard offset shadow, never a coloured glow (the house-map focus glow in ultramarine is the one focus-only exception).",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** give each section one ink field (vermilion, ultramarine, mustard, ink or paper) and separate sections with a 2px ink rule.",
+      "**Do** build illustration from flat cut-paper shapes run through the shared `#cut-paper` filter, with overlapping shapes on `mix-blend-mode: multiply`.",
+      "**Do** lay the `.grain` multiply layer over every vermilion, ultramarine, mustard or category-ink field, kept beneath the content.",
+      "**Do** give every section title the wash-pass band, switching its colour to the field's contrast ink where mustard would vanish.",
+      "**Do** use the paper rest and paper lift shadows for anything that sits on a field, and 2px ink borders for structure.",
+      "**Do** animate with translate plus a 0.5 to 2deg rotation on `cubic-bezier(0.23, 1, 0.32, 1)`: 140ms press, 220ms hover, 700ms entrance; gate hover motion behind `(hover: hover) and (pointer: fine)`.",
+      "**Do** keep text visible from the first frame: entrance keyframes move position only, never opacity. The pass-wipe is scroll-driven (`animation-timeline: view()`, range entry 20% to cover 40%) behind `@supports`, so browsers without it show the plain heading.",
+      "**Do** make reduced motion static: transitions and animations collapse to 0.01ms, smooth scroll turns off, the pass-wipe band is not drawn, and the 3D hero is replaced by the SVG poster.",
+      "**Do** print catalogue codes and counts as poster credits in tracked uppercase tabular display type."
+    ],
+    "donts": [
+      "**Don't** use hard offset shadows, coloured glows or gradients on surfaces.",
+      "**Don't** set mustard text on paper, or paper text on vermilion below 24px (19px bold).",
+      "**Don't** round corners beyond 2px on slabs, fields or cards; pills are for counts only.",
+      "**Don't** place small uppercase labels above headlines as decoration; tracked capitals are for index data.",
+      "**Don't** use grime olive in interface elements; it is the \"before\" layer of illustration only.",
+      "**Don't** bring tilts, fans or entrance motion into the admin Operate surface."
+    ]
+  }
+}
