@@ -39,16 +39,11 @@ export function SiteFooter() {
             <li>
               <Link href="/polityka-prywatnosci">Polityka prywatności</Link>
             </li>
-            <li>
-              <a href={business.facebook} rel="noopener" target="_blank">
-                Facebook <span className="visually-hidden">(otwiera się w nowej karcie)</span>
-              </a>
-            </li>
           </ul>
         </div>
       </div>
       <div className={`wrap ${css.base}`}>
-        <p>© {new Date().getFullYear()} Washing service · Jelenia Góra · Wystawiamy faktury VAT</p>
+        <p>© {new Date().getFullYear()} W Company · Jelenia Góra · Wystawiamy faktury VAT</p>
       </div>
     </footer>
   );

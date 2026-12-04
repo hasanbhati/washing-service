@@ -43,7 +43,7 @@ export function SiteHeader() {
   return (
     <header ref={headerRef} className={css.header}>
       <div className={`wrap ${css.bar}`}>
-        <Link href="/" className={css.home} aria-label="Washing service — strona główna">
+        <Link href="/" className={css.home} aria-label="W Company — strona główna">
           <Logo />
         </Link>
 

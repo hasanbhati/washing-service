@@ -2,8 +2,8 @@ import type { MetadataRoute } from "next";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "Washing service — Jelenia Góra",
-    short_name: "Washing service",
+    name: "W Company — Jelenia Góra",
+    short_name: "W Company",
     lang: "pl",
     start_url: "/",
     display: "standalone",

@@ -16,7 +16,7 @@ export function Logo({ className }: { className?: string }) {
     <span className={`logo ${className ?? ""}`}>
       <Symbol className="logo__mark" />
       <span className="logo__text">
-        <span className="logo__name">washing service</span>
+        <span className="logo__name">W Company</span>
         <span className="logo__place">Jelenia Góra</span>
       </span>
     </span>

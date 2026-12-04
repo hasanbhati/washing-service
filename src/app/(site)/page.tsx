@@ -22,7 +22,6 @@ export default async function HomePage() {
     email: business.email,
     address: { "@type": "PostalAddress", addressLocality: business.city, postalCode: business.postalCode, addressCountry: "PL" },
     areaServed: business.city,
-    sameAs: [business.facebook],
     url: getSiteUrl(),
   };
 

@@ -11,7 +11,7 @@ export default function PrivacyPage() {
       <p className={css.draft}>Wersja robocza — przed uruchomieniem strony właściciel uzupełnia dane firmy i zatwierdza treść (najlepiej z prawnikiem).</p>
       <h2>Kto przetwarza dane</h2>
       <p>
-        Administratorem danych jest Washing service, {business.city}. Kontakt: {business.email}, tel. {business.phones[0].display}. [Pełna nazwa firmy, adres i NIP — do uzupełnienia.]
+        Administratorem danych jest W Company, {business.city}. Kontakt: {business.email}, tel. {business.phones[0].display}. [Pełna nazwa firmy, adres i NIP — do uzupełnienia.]
       </p>
       <h2>Jakie dane i po co</h2>
       <ul>

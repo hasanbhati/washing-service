@@ -10,7 +10,7 @@ export default function TermsPage() {
       <h1>Regulamin</h1>
       <p className={css.draft}>Wersja robocza — przed uruchomieniem sprzedaży online właściciel uzupełnia dane firmy i zasady (najlepiej z prawnikiem).</p>
       <h2>Sprzedawca</h2>
-      <p>Washing service, {business.city}. Kontakt: {business.email}, tel. {business.phones[0].display}. [Pełna nazwa firmy, adres i NIP — do uzupełnienia.]</p>
+      <p>W Company, {business.city}. Kontakt: {business.email}, tel. {business.phones[0].display}. [Pełna nazwa firmy, adres i NIP — do uzupełnienia.]</p>
       <h2>Zamówienia i płatności</h2>
       <ul>
         <li>Przez stronę można zamówić wynajem sprzętu i usługi z podaną ceną. Pozostałe usługi wyceniamy indywidualnie na zapytanie.</li>

@@ -1,5 +1,4 @@
 import Image from "next/image";
-import { business } from "@/lib/business";
 import { ReelPlayer } from "./ReelPlayer";
 import css from "./Realizations.module.css";
 
@@ -27,13 +26,7 @@ export function Realizations() {
           <h2 id="real-title" className="section-title">
             Metamorfozy, nie obietnice.
           </h2>
-          <p className={css.intro}>
-            Zdjęcia i filmy z naszych realizacji. Więcej na{" "}
-            <a href={business.facebook} target="_blank" rel="noopener">
-              naszym Facebooku<span className="visually-hidden"> (otwiera się w nowej karcie)</span>
-            </a>
-            .
-          </p>
+          <p className={css.intro}>Zdjęcia i filmy z naszych realizacji.</p>
         </div>
 
         <ul className={css.wall}>

@@ -3,6 +3,7 @@
 import { randomUUID } from "node:crypto";
 import { redirect } from "next/navigation";
 import { db, schema } from "@/db";
+import { primaryPhone } from "@/lib/business";
 import { getServicesByIds } from "@/lib/catalog";
 import { CheckoutSchema, QuoteSchema, fieldErrors, type FormResult } from "@/lib/forms";
 import { priceCart } from "@/lib/pricing";
@@ -27,7 +28,7 @@ export async function checkout(_prev: FormResult, formData: FormData): Promise<F
   if (!parsed.success) return { errors: fieldErrors(parsed.error), values, message: "Popraw zaznaczone pola." };
 
   if (await hitRateLimit(`checkout:${await clientIp()}`, 10, 600)) {
-    return { values, message: "Zbyt wiele prób. Spróbuj ponownie za kilka minut albo zadzwoń: 603 545 855." };
+    return { values, message: `Zbyt wiele prób. Spróbuj ponownie za kilka minut albo zadzwoń: ${primaryPhone.display}.` };
   }
 
   const d = parsed.data;
@@ -88,7 +89,7 @@ export async function requestQuote(_prev: FormResult, formData: FormData): Promi
   const parsed = QuoteSchema.safeParse(values);
   if (!parsed.success) return { errors: fieldErrors(parsed.error), values, message: "Popraw zaznaczone pola." };
   if (await hitRateLimit(`quote:${await clientIp()}`, 5, 600)) {
-    return { values, message: "Zbyt wiele zapytań. Spróbuj za kilka minut albo zadzwoń: 603 545 855." };
+    return { values, message: `Zbyt wiele zapytań. Spróbuj za kilka minut albo zadzwoń: ${primaryPhone.display}.` };
   }
   const d = parsed.data;
   const [service] = d.serviceId ? await getServicesByIds([d.serviceId]) : [];

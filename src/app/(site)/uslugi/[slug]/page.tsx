@@ -15,7 +15,7 @@ export async function generateMetadata({ params }: PageProps<"/uslugi/[slug]">):
   if (!row) return {};
   return {
     title: row.service.name,
-    description: `${row.service.summary} ${priceLabel(row.service)}. Washing service, Jelenia Góra.`,
+    description: `${row.service.summary} ${priceLabel(row.service)}. W Company, Jelenia Góra.`,
     alternates: { canonical: `/uslugi/${row.service.slug}` },
   };
 }

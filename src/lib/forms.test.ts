@@ -5,7 +5,7 @@ describe("forms validation", () => {
   const baseCheckout = {
     customerName: "Jan Kowalski",
     email: "jan@example.com",
-    phone: "603 545 855",
+    phone: "000 000 000",
     address: "ul. Jelenia 1, Jelenia Góra",
     preferredDate: "",
     notes: "",

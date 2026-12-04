@@ -1,15 +1,13 @@
-/** Contact facts from the business's Facebook Page (scraped 30 Nov 2026). */
+/** Placeholder business and contact details — replace with live details before launch. */
 export const business = {
-  name: "Washing service",
+  name: "W Company",
   city: "Jelenia Góra",
-  postalCode: "58-506",
+  postalCode: "00-000",
   phones: [
-    { display: "603 545 855", href: "tel:+48603545855" },
-    { display: "794 990 703", href: "tel:+48794990703" },
+    { display: "000 000 000", href: "tel:+48000000000" },
+    { display: "000 000 001", href: "tel:+48000000001" },
   ],
-  email: "washingservice@wp.pl",
-  facebook: "https://www.facebook.com/profile.php?id=61576276970005",
-  followers: 206,
+  email: "kontakt@example.com",
 } as const;
 
 export const primaryPhone = business.phones[0];

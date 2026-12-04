@@ -7,7 +7,7 @@ export function warsawToday(): string {
 const phone = z
   .string()
   .trim()
-  .regex(/^[+\d][\d\s-]{7,16}$/, { error: "Podaj numer telefonu, np. 603 545 855." });
+  .regex(/^[+\d][\d\s-]{7,16}$/, { error: "Podaj numer telefonu, np. 000 000 000." });
 
 export const CheckoutSchema = z
   .object({

@@ -21,12 +21,12 @@ const siteUrl = getSiteUrl();
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "Washing service — mycie, malowanie, ogród i montaż | Jelenia Góra",
-    template: "%s | Washing service Jelenia Góra",
+    default: "W Company — mycie, malowanie, ogród i montaż | Jelenia Góra",
+    template: "%s | W Company Jelenia Góra",
   },
   description:
     "Jedna ekipa do całego domu w Jeleniej Górze: mycie dachów, elewacji i kostki, usuwanie graffiti, malowanie, ogród, montaż podłóg, kuchni i drzwi oraz wynajem sprzętu.",
-  openGraph: { type: "website", locale: "pl_PL", siteName: "Washing service" },
+  openGraph: { type: "website", locale: "pl_PL", siteName: "W Company" },
   formatDetection: { telephone: false },
 };
 

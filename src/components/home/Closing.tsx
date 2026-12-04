@@ -13,12 +13,7 @@ export function Review() {
           <blockquote>
             <p>„Konkretni i bardzo profesjonalni panowie, godni polecenia.”</p>
           </blockquote>
-          <figcaption>
-            Małgorzata Chmiel, opinia na Facebooku, 10 maja 2026 ·{" "}
-            <a href={`${business.facebook}&sk=reviews`} target="_blank" rel="noopener">
-              zobacz opinie<span className="visually-hidden"> (otwiera się w nowej karcie)</span>
-            </a>
-          </figcaption>
+          <figcaption>Małgorzata K., opinia klienta</figcaption>
         </figure>
       </div>
     </section>
